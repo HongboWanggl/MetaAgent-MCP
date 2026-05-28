@@ -17,3 +17,9 @@ meta-agent = "meta_agent.__main__:main"
 [build-system]
 requires = ["setuptools>=64"]
 build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["meta_agent"]
+
+[tool.setuptools.package-dir]
+"meta_agent" = "."
